@@ -3,7 +3,18 @@
         <title> - </title>
         <link>/posts/</link>
         <description> | </description>
-        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 28 Nov 2026 00:00:00 &#43;0800</lastBuildDate><atom:link href="/posts/" rel="self" type="application/rss+xml" /><item>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 20 Dec 2026 15:48:06 &#43;0000</lastBuildDate><atom:link href="/posts/" rel="self" type="application/rss+xml" /><item>
+    <title>重复的、老套的故事里，时间是唯一的主角</title>
+    <link>/why-tora-san/</link>
+    <pubDate>Sun, 20 Dec 2026 15:48:06 &#43;0000</pubDate>
+    <author>Cyan Zhou</author>
+    <guid>/why-tora-san/</guid>
+    <description><![CDATA[<p>说起来，我会看《寅次郎的故事》，是因为喜欢看剑戟片。</p>
+<p>疫情期间待在家里，看了很多电影。那阵子我很喜欢找超长系列来看，譬如《带子雄狼》和《座头市》。由此，才偶然之间开始看《寅次郎的故事》。</p>
+<p>不知道是什么缘故，好像日本人非常擅长拍这样的作品：完全一样的剧情结构，做事逻辑清晰的主角，看了第一部、第二部、第三部都没什么太大区别，但是越是没区别，你越是喜欢去看，好像是一种确定性在作祟。</p>
+<p>这样的作品似乎只有日本才有。其他类似的系列电影，总是需要在下一部里找一些新花样，生怕观众的注意力会丧失。但是在上世纪的日本社会，这种确定性，这种重复的剧情、重复的上映时间、重复的主角，以及完全一样的服装和演员，并没有给大家带来困扰。可能这也是属于日本的一种时代精神 zeitgeist 吧。</p>]]></description>
+</item>
+<item>
     <title>干煸鸡、鱼火锅、苦瓜排骨汤和沙葱牛肉</title>
     <link>/20261128-november-dinner/</link>
     <pubDate>Sat, 28 Nov 2026 00:00:00 &#43;0800</pubDate>
@@ -74,14 +85,6 @@
     <author>Cyan Zhou</author>
     <guid>/20250612-spicy-chili-roujiamo/</guid>
     <description><![CDATA[记录这周尝试的几道菜肴。]]></description>
-</item>
-<item>
-    <title>Shortcode的几点应用</title>
-    <link>/20250524-shortcodeplayground/</link>
-    <pubDate>Sat, 24 May 2025 10:15:13 &#43;0000</pubDate>
-    <author>Cyan Zhou</author>
-    <guid>/20250524-shortcodeplayground/</guid>
-    <description><![CDATA[用shortcode功能减轻博客书写的负担]]></description>
 </item>
 </channel>
 </rss>
