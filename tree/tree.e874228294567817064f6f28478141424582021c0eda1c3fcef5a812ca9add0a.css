@@ -1,0 +1,119 @@
+/* Keep the theme's header and footer outside the interactive area. */
+body:has(#article-tree) .main > .container {padding:var(--header-height) 0 0}
+/* Lock scrolling without changing the drawing width on desktop. */
+html:has(#article-tree) {scrollbar-gutter:stable}
+body:has(#article-tree dialog[open]) {overflow:hidden}
+body:has(#article-tree) {background:#f4f4f3}
+#article-tree {position:relative}
+#article-tree dialog {color:#222;background:#fff;line-height:1.5}
+#article-tree .tree-bar {flex:none}
+#article-tree .intro h1 {padding:0}
+#article-tree * {box-sizing:border-box}
+#article-tree {background:#f4f4f3;--mono:"IBM Plex Mono","SFMono-Regular",Menlo,Consolas,monospace;margin:0;color:#161616;font:16px/1.5 var(--global-font-family)}
+#article-tree {display:flex;flex-direction:column;height:calc(100svh - var(--header-height) - 2rem);min-height:626px;padding:0 5%}
+#article-tree a, #article-tree button {color:inherit;text-decoration:none}
+#article-tree button {font:inherit;box-shadow:none;border:none;background:none;padding:0;cursor:pointer}
+#article-tree button:disabled {cursor:default}
+#article-tree .tree-heading, #article-tree .tree-bar, #article-tree nav, #article-tree .tools {display:flex;align-items:center;gap:2.3vw}
+#article-tree .tree-heading, #article-tree .tree-bar {justify-content:space-between;height:64px;font-size:14px;border-bottom:1px solid #ddd}
+#article-tree a:hover, #article-tree .tools button:hover {text-decoration:underline}
+#article-tree .tree-bar {border:0;border-top:1px solid #ddd;font:13px var(--mono);color:#555}
+#article-tree section {position:relative;flex:1;touch-action:none}
+#article-tree .intro, #article-tree .plate, #article-tree #hint {position:absolute;pointer-events:none}
+#article-tree .intro {top:12%}
+#article-tree h1 {font-weight:700;margin:0;font-size:1.85rem;line-height:1.22}
+#article-tree .intro i {display:block;margin-top:6px;color:#555;font-style:normal}
+#article-tree .plate {right:0;top:19%;transform:translateY(-50%);width:min(25%,22em);text-align:left;color:#666;font-size:14px;line-height:1.75}
+#article-tree .plate strong {display:block;font-size:16px;color:#333}
+#article-tree .plate p {margin:5px 0 0;text-wrap:pretty}
+[theme=dark] #article-tree .plate strong {color:#eee}
+#article-tree #hint {top:45%;width:100%;text-align:center;color:#777;font-size:13px;transition:opacity .4s}
+#article-tree #roots {position:absolute;width:100%;height:100%;pointer-events:none}
+#article-tree #tree {position:absolute;left:50%;transform:translate(-52.9%,-99%);pointer-events:none;aspect-ratio:1;background:var(--plant) center/contain no-repeat;overflow:visible}
+#article-tree .node, #article-tree .tag {position:absolute;transform:translate(-50%,-50%);padding:7px 10px;white-space:nowrap;background:none;transition:color .35s,opacity .45s}
+#article-tree .node {font-size:clamp(22px,2vw,32px);line-height:1.15;font-weight:bold;color:#d8d8d7}
+#article-tree .node small {display:block;font:12px var(--mono);margin-top:3px}
+#article-tree .node:before, #article-tree .tag:before {content:"";position:absolute;top:0;left:50%;transform:translate(-50%,-50%);width:6px;height:6px;border-radius:50%;background:white;border:1px solid currentColor}
+#article-tree .node.live {color:#888}
+#article-tree .node.live:before, #article-tree .tag:before {background:currentColor}
+#article-tree .node:hover, #article-tree .node:focus-visible, #article-tree .node.near, #article-tree .tag:hover {color:#000}
+#article-tree .tag {font:15px var(--mono);opacity:0;pointer-events:none;color:#383838}
+#article-tree .tag.show {opacity:1;pointer-events:auto}
+#article-tree .tag:before {width:3px;height:3px}
+#article-tree .tag:hover {text-decoration:underline}
+#article-tree sup {margin-left:4px;font-size:11px;color:#777}
+#article-tree dialog {margin:0 0 0 auto;border:none;height:100%;max-height:none;width:min(450px,100%);max-width:none;padding:28px}
+#article-tree dialog::backdrop {background:#0002}
+#article-tree dialog .tree-heading {font-size:26px}
+#article-tree dialog i {font-style:normal;font-weight:bold}
+#article-tree dialog a {display:block;padding:16px 0;border-bottom:1px solid #ddd}
+#article-tree dialog small {display:block;color:#666;font:12px var(--mono);margin-top:6px}
+#article-tree dialog nav {gap:8px;flex-wrap:wrap;margin:18px 0}
+#article-tree dialog nav button {border:1px solid #ccc;padding:6px 10px;font-size:13px}
+#article-tree button.on {background:#111;color:white}
+@media(prefers-reduced-motion:reduce){#article-tree * {transition:none!important}}
+#article-tree #hint {top:53%}
+#article-tree .node.upper:before {top:100%;left:calc(50% + var(--offset))}
+#article-tree .node:not(.upper):before {top:0}
+#article-tree .node.live {color:#666}
+#article-tree .node:hover, #article-tree .node.near, #article-tree .node:focus-visible {color:#111}
+#article-tree .node:before {background:#f4f4f3}
+#article-tree .node.live:before {background:#333}
+#article-tree .node, #article-tree .tag {padding:8px 5px}
+#article-tree #tree {mask-image:linear-gradient(black 94%,transparent 100%)}
+#article-tree #collar {position:absolute;left:50%;transform:translate(-50%,-50%);pointer-events:none;overflow:visible}
+#article-tree #soil {position:absolute;left:50%;transform:translate(-50%,-70%);mix-blend-mode:multiply;pointer-events:none}
+
+@media(pointer:coarse){#article-tree section {touch-action:pan-y pinch-zoom}}
+@media(max-width:960px){
+#article-tree {min-height:calc(684px + env(safe-area-inset-top) + env(safe-area-inset-bottom));padding:env(safe-area-inset-top) 4% env(safe-area-inset-bottom)}
+#article-tree .tree-bar {height:52px;flex:none;font-size:13px}
+#article-tree .plate {display:none}
+#article-tree .tools {width:100%;justify-content:space-between;gap:0}
+#article-tree .tools button {display:grid;place-items:center;min-height:44px;min-width:44px}
+#article-tree .tools {width:auto;flex:1;justify-content:space-around}
+#article-tree #status {font-size:12px;border-right:1px solid #ccc;padding-right:3vw;margin-right:1vw;white-space:nowrap}
+#article-tree section {touch-action:pan-y pinch-zoom}
+#article-tree .intro {top:1.8%;text-align:center;width:100%;font-size:13px}
+#article-tree .intro i {margin-top:1px}
+#article-tree h1 {font-size:26px}
+#article-tree #hint {top:50%;font:13px var(--mono);color:#696969}
+#article-tree .node {font-size:22px;color:#9b9b99;min-width:66px;padding:6px 2px}
+#article-tree .node.live, #article-tree .node[aria-expanded=true] {color:#292929}
+#article-tree .node small {font-size:11px}
+#article-tree .tag {height:44px;min-width:54px;font-size:13px;padding:0 2px;color:#262626}
+#article-tree .tag:before {width:4px;height:4px}
+#article-tree sup {margin-left:2px}
+#article-tree dialog {margin:auto 0 0;padding:0 5% max(20px,env(safe-area-inset-bottom));height:auto;max-height:78svh;width:100%;border-radius:20px 20px 0 0;overscroll-behavior:contain}
+#article-tree dialog .tree-heading {font-size:22px;position:sticky;top:0;background:white;height:62px}
+#article-tree dialog  .tree-heading button {width:44px;height:44px;font-size:26px}
+#article-tree dialog nav {margin:12px 0 4px;gap:6px}
+#article-tree dialog nav button {min-height:44px;font-size:13px}
+#article-tree dialog a {padding:14px 0;font-size:16px}
+ 
+#article-tree .tools button:disabled {text-decoration:none}
+#article-tree .node[aria-expanded=true]:before {background:#333}
+}
+@media(min-width:540px) and (max-width:960px){
+#article-tree {max-width:760px;margin:auto;padding-inline:6%}
+#article-tree .tag {font-size:15px}
+#article-tree .node {font-size:24px}
+#article-tree dialog {max-width:640px;margin-inline:auto}
+
+}
+@media(max-width:680px){#article-tree section, #article-tree dialog {font-family:"Noto Serif SC",serif}}
+@media(max-width:360px){#article-tree .tag, #article-tree .tree-bar {font-size:12px}
+#article-tree .node {min-width:60px;font-size:20px}
+#article-tree .node small {font-size:10px}}
+
+body[theme=dark]:has(#article-tree), [theme=dark] #article-tree {background:#222;color:#eee}
+[theme=dark] #article-tree #roots {filter:invert(1)}
+[theme=dark] #article-tree #soil {filter:invert(1) hue-rotate(180deg);mix-blend-mode:screen}
+[theme=dark] #article-tree :is(.plate,.intro i,#hint,.tree-bar,sup) {color:#bbb}
+[theme=dark] #article-tree .node {color:#888}
+[theme=dark] #article-tree :is(.node.live,.node.near,.node:hover,.tag,.node:focus-visible) {color:#eee}
+[theme=dark] #article-tree .node:before {background:#333}
+[theme=dark] #article-tree .node.live:before {background:#eee}
+[theme=dark] #article-tree :is(dialog,.tree-heading) {background:#292929;color:#eee}
+[theme=dark] #article-tree :is(dialog a,dialog small) {color:#ddd;border-color:#555}
+[theme=dark] #article-tree button.on {background:#ddd;color:#222}
